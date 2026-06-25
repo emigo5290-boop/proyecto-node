@@ -1,0 +1,13 @@
+{
+  "name": "proyecto-node",
+  "version": "1.0.0",
+  "description": "trabajo evaluativo",
+  "license": "ISC",
+  "author": "Herrera Benjamin, Bustos Marianella, Marquez Esmeralda Nataly, Gomez Maria Emilia",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  }
+}
