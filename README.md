@@ -11,7 +11,7 @@ Sistema interactivo de consola que permite seleccionar productos desde un catál
 | Gomez, Maria Emilia |
 | Herrera, Benjamin |
 | Marquez, Esmeralda Nataly |
-| Bustos, Marianella |
+| Busto, Marianella |
 
 ---
 
